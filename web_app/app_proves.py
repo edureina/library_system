@@ -55,7 +55,7 @@ def system_status():
 def search_book():
     return render_template("search_book.html")
 
-@app.route("search_book", methods=["POST"])
+@app.route("/search_book", methods=["POST"])
 def search_book_process():
     nombre = request.form["nombre"]
     
