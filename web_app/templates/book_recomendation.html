@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Book recomendation{% endblock %}
+
+{% block content %}
+<h1>Search a book</h1>
+
+<form method="POST">
+    <label for="nombre">Nombre:</label>
+    <input type="text" name="nombre" required><br><br>
+    <button type="submit"> Register</button>
+</form>
+{% endblock %}

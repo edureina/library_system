@@ -21,10 +21,12 @@
 </head>
 <body>
     <nav>
-        <a href="{{ url_for('home') }}">Inicio</a>
+        <a href="{{ url_for('base_prova') }}">Inicio</a>
         <a href="{{ url_for('library_registration_formular') }}">Library registration</a>
         <a href="{{ url_for('user_registration_formular') }}">User registration</a>
         <a href="{{ url_for('system_status') }}">Estado del sistema</a>
+        <a href="{{ url_for('search_user_process') }}">Search a book</a>
+        <a href="{{ url_for('book_recomendation') }}">Book Recomendations</a>
         {# <!-- cuando actives las demás páginas --> #}
         {# <!-- <a href="{{ url_for('user_registration_formular') }}">Registrar usuario</a> --> #}
     </nav>
